@@ -25,10 +25,10 @@ Hotbar shows a palette of tools. One of the tools is highlighted as *primary too
 
 The currently active primary tool affects what commands can be triggered with keyboard and mouse.
 
+[[/images/guide-hotbar.png]]
+
 - You can select the primary tool by clicking on an icon in the hotbar.
 - if your mouse has 5 buttons, the extra buttons can be use to cycle through tools
-
-[[/images/guide-hotbar.png]]
 
 Tools from left to right
 
@@ -45,6 +45,8 @@ Tools from left to right
 
 At the top of the Viewport window there is a toolbar with buttons and combo boxes to control the Viewport window.
 
+[[/images/guide-viewport-toolbar.png]]
+
 Controls from left to right:
 
 - Button with three dots: Opens Viewport config window, to adjust viewport settings
@@ -58,7 +60,6 @@ Controls from left to right:
 - A combo box for selecting which camera to use in the viewport ("Camera A")
 - A combo box for selecting default / override shader for the viewport ("Circular Brushed Metal")
 
-[[/images/guide-viewport-toolbar.png]]
 
 ### Scene Hierarchy Window
 
