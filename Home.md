@@ -62,7 +62,7 @@ Controls from left to right:
 
 ### Scene Hierarchy Window
 
-[[/images/guide-scene-hierarhcy.png]]
+[[/images/guide-scene-hierarchy.png]]
 
 - You reorder nodes by dragging
 - Dragging node on top of another node will parent the dragged node to the hovered node
